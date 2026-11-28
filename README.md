@@ -1,10 +1,11 @@
 
+
 <h1 align="center">
   Hi, I'm Amira! 👋
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Networking+Enthusiast+%F0%9F%8C%90;Cybersecurity+Explorer+%F0%9F%94%90;Turning+Knowledge+Into+Practice+%F0%9F%92%BB" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&height=60&lines=Computer+Networking+%F0%9F%8C%90;Cybersecurity+%F0%9F%94%90;Network+Security+%F0%9F%9B%A1%EF%B8%8F;Network+Infrastructure+%F0%9F%96%A7" />
 </p>
 
 ---
@@ -25,7 +26,14 @@ My goal is to keep expanding my knowledge, strengthen my problem-solving skills,
 - 🔐 Cybersecurity
 - 🛡️ Network Security
 - 🖧 Network Infrastructure
-- 💻 Technical Problem-Solving
+- 💻 Operating Systems
+
+## 🛠️ Technologies & Tools
+
+- Cisco Packet Tracer
+- Wireshark
+- Windows
+- Linux
 
 ## 🚀 Projects & Learning
 
