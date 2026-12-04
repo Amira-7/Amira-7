@@ -20,6 +20,12 @@ I believe the best way to develop technical skills is through hands-on experienc
 
 My goal is to keep expanding my knowledge, strengthen my problem-solving skills, and build a solid foundation in networking and cybersecurity.
 
+## Let's Connect
+
+📧 **Email:** [Contact Me](mailto:amira.alharbi60@gmail.com)
+
+💬 **WhatsApp:** [Message Me](https://wa.me/966543962686)
+
 ## 🎯 Areas of Interest
 
 - 🌐 Computer Networking
